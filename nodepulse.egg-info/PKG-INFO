@@ -1,0 +1,22 @@
+Metadata-Version: 2.4
+Name: nodepulse
+Version: 0.1.0
+Summary: Lightweight host health monitoring CLI for Linux nodes
+Author: NodePulse contributors
+License-Expression: MIT
+Keywords: monitoring,cli,linux,health-check
+Classifier: Development Status :: 3 - Alpha
+Classifier: Environment :: Console
+Classifier: Intended Audience :: System Administrators
+Classifier: Operating System :: POSIX :: Linux
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3 :: Only
+Classifier: Programming Language :: Python :: 3.10
+Classifier: Programming Language :: Python :: 3.11
+Classifier: Programming Language :: Python :: 3.12
+Classifier: Programming Language :: Python :: 3.13
+Classifier: Topic :: System :: Monitoring
+Requires-Python: >=3.10
+Provides-Extra: dev
+Requires-Dist: build>=1.2.2; extra == "dev"
+Requires-Dist: ruff>=0.12.0; extra == "dev"

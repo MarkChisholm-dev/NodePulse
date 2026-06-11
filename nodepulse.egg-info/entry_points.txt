@@ -1,0 +1,2 @@
+[console_scripts]
+nodepulse = nodepulse.cli:main

@@ -1,0 +1,16 @@
+{
+  "mount_points": ["/", "/var"],
+  "disk_threshold_percent": 85,
+  "memory_threshold_percent": 90,
+  "load_threshold_per_cpu": 1.5,
+  "cpu_temp_threshold_celsius": 80,
+  "services": ["nginx", "postgresql", "docker"],
+  "alerts": {
+    "log_file": "/var/log/nodepulse-alerts.log",
+    "syslog": true,
+    "syslog_ident": "nodepulse",
+    "syslog_facility": "user",
+    "webhook_url": "http://localhost:9000/alerts",
+    "webhook_timeout_seconds": 5
+  }
+}
